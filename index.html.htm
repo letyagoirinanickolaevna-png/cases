@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валерия Сергеева | Менеджер по работе с клиентами</title>
+    <meta name="description" content="Портфолио Валерии Сергеевой — Менеджер по работе с клиентами и специалист по клиентскому сервису в EdTech с 7+ лет опыта">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            50: '#ECFDF5',
+                            100: '#D1FAE5',
+                            200: '#A7F3D0',
+                            300: '#6EE7B7',
+                            400: '#34D399',
+                            500: '#10B981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065F46',
+                            900: '#064E3B',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'slide-in-left': 'slideInLeft 0.8s ease-out forwards',
+                        'slide-in-right': 'slideInRight 0.8s ease-out forwards',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        slideInLeft: {
+                            '0%': { opacity: '0', transform: 'translateX(-30px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' }
+                        },
+                        slideInRight: {
+                            '0%': { opacity: '0', transform: 'translateX(30px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #064E3B 0%, #047857 50%, #059669 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #047857, #10B981, transparent);
+        }
+        
+        @media (min-width: 768px) {
+            .timeline-line::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+        
+        .skill-tag {
+            transition: all 0.2s ease;
+        }
+        
+        .skill-tag:hover {
+            transform: scale(1.05);
+            background-color: #047857;
+            color: white;
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #047857;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .hero-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23047857' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #047857;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #065F46;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-br from-emerald-600 to-emerald-800 rounded-xl flex items-center justify-center text-white font-bold text-lg md:text-xl shadow-lg group-hover:shadow-emerald-500/30 transition-all duration-300">
+                        VS
+                    </div>
+                    <div class="hidden sm:block">
+                        <div class="font-bold text-gray-900 text-sm md:text-base">Валерия Сергеева</div>
+                        <div class="text-xs text-gray-500">Менеджер по работе с клиентами</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-1">
+                    <a href="#about" class="nav-link px-4 py-2 text-sm font-medium text-gray-600 hover:text-emerald-700 transition-colors">Обо мне</a>
+                    <a href="#experience" class="nav-link px-4 py-2 text-sm font-medium text-gray-600 hover:text-emerald-700 transition-colors">Опыт</a>
+                    <a href="#skills" class="nav-link px-4 py-2 text-sm font-medium text-gray-600 hover:text-emerald-700 transition-colors">Навыки</a>
+                    <a href="#education" class="nav-link px-4 py-2 text-sm font-medium text-gray-600 hover:text-emerald-700 transition-colors">Образование</a>
+                    <a href="#contact" class="px-5 py-2.5 text-sm font-semibold text-emerald-700 border border-emerald-700 rounded-full hover:bg-emerald-50 transition-all duration-300">Связаться</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                    <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 shadow-lg">
+            <div class="p-4 flex flex-col gap-2">
+                <a href="#about" class="mobile-link px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">Обо мне</a>
+                <a href="#experience" class="mobile-link px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">Опыт</a>
+                <a href="#skills" class="mobile-link px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">Навыки</a>
+                <a href="#education" class="mobile-link px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">Образование</a>
+                <a href="https://t.me/vlr_srg" target="_blank" rel="noopener noreferrer" class="mobile-link mt-2 flex items-center justify-center gap-2 w-full py-3 bg-emerald-700 text-white rounded-xl font-semibold shadow-md hover:bg-emerald-600 transition-all">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    Написать в Telegram
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-24 md:pt-32 pb-16 md:pb-24 hero-pattern">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <!-- Left Column -->
+                <div class="space-y-6 md:space-y-8 animate-slide-up">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse-slow"></span>
+                        EdTech & Customer Success Specialist
+                    </div>
+                    
+                    <h1 class="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-[1.15] text-gray-900">
+                        Менеджер по работе с клиентами, который повышает LTV и сохраняет клиентов
+                    </h1>
+                    
+                    <p class="text-base md:text-lg text-gray-600 leading-relaxed max-w-xl">
+                        Помогаю образовательным проектам выстраивать экологичные продажи, улучшать онбординг и снижать отток. 
+                        Более <span class="font-semibold text-gray-900">7 лет опыта</span> в управлении клиентским опытом и digital-маркетинге.
+                    </p>
+
+                    <!-- Key Metrics -->
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-4">
+                        <div class="bg-gray-50 rounded-xl p-4 text-center hover:bg-emerald-50 transition-colors duration-300 card-hover">
+                            <div class="flex justify-center mb-2">
+                                <svg class="text-emerald-700 w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                            </div>
+                            <div class="text-2xl md:text-3xl font-bold text-gray-900">7+</div>
+                            <div class="text-xs text-gray-500">лет опыта</div>
+                        </div>
+                        <div class="bg-gray-50 rounded-xl p-4 text-center hover:bg-emerald-50 transition-colors duration-300 card-hover">
+                            <div class="flex justify-center mb-2">
+                                <svg class="text-emerald-700 w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <div class="text-2xl md:text-3xl font-bold text-gray-900">250+</div>
+                            <div class="text-xs text-gray-500">клиентов в портфеле</div>
+                        </div>
+                        <div class="bg-gray-50 rounded-xl p-4 text-center hover:bg-emerald-50 transition-colors duration-300 card-hover">
+                            <div class="flex justify-center mb-2">
+                                <svg class="text-emerald-700 w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                            </div>
+                            <div class="text-2xl md:text-3xl font-bold text-gray-900">90%</div>
+                            <div class="text-xs text-gray-500">заполняемость групп</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="https://t.me/vlr_srg" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-center gap-2 px-8 py-4 bg-emerald-700 text-white rounded-full font-semibold shadow-lg shadow-emerald-700/20 hover:shadow-emerald-700/30 hover:-translate-y-1 transition-all duration-300">
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            Написать в Telegram
+                        </a>
+                        <a href="mailto:vlr.srg@mail.ru" class="flex items-center justify-center gap-2 px-8 py-4 bg-white text-gray-900 border border-gray-200 rounded-full font-semibold hover:bg-gray-50 hover:border-gray-300 transition-all duration-300">
+                            <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            Отправить email
+                        </a>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="flex flex-wrap gap-4 pt-4 text-sm text-gray-600">
+                        <a href="tel:+79994681947" class="flex items-center gap-2 hover:text-emerald-700 transition-colors">
+                            <svg class="text-emerald-700 w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.6 1.32h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6.09 6.09l1.04-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+7 (999) 468-19-47</span>
+                        </a>
+                        <div class="flex items-center gap-2">
+                            <svg class="text-emerald-700 w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Москва, м. Текстильщики</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Icon Cards -->
+                <div class="relative animate-slide-in-right">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover flex flex-col items-start gap-3">
+                            <div class="w-11 h-11 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-700">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 text-sm">Удержание клиентов</div>
+                                <div class="text-xs text-gray-500 mt-1">Снижение оттока и рост LTV</div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover flex flex-col items-start gap-3">
+                            <div class="w-11 h-11 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 text-sm">EdTech-экспертиза</div>
+                                <div class="text-xs text-gray-500 mt-1">7+ лет в образовании</div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover flex flex-col items-start gap-3">
+                            <div class="w-11 h-11 bg-violet-50 rounded-xl flex items-center justify-center text-violet-600">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 text-sm">Аналитика продаж</div>
+                                <div class="text-xs text-gray-500 mt-1">CRM, воронки, метрики</div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover flex flex-col items-start gap-3">
+                            <div class="w-11 h-11 bg-amber-50 rounded-xl flex items-center justify-center text-amber-600">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 text-sm">Онбординг</div>
+                                <div class="text-xs text-gray-500 mt-1">250+ клиентов в портфеле</div>
+                            </div>
+                        </div>
+                        <div class="col-span-2 bg-emerald-700 rounded-2xl p-6 shadow-sm card-hover flex items-center gap-4">
+                            <div class="w-11 h-11 bg-white/20 rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-white text-sm">Открыта к предложениям</div>
+                                <div class="text-xs text-emerald-200 mt-1">Гибрид / Удалённо / Офис</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative Elements -->
+                    <div class="absolute -top-4 -right-4 w-32 h-32 bg-emerald-100 rounded-full blur-3xl opacity-60 -z-10"></div>
+                    <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-blue-50 rounded-full blur-3xl opacity-60 -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-28 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full text-emerald-700 text-sm font-semibold mb-6 shadow-sm">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    Обо мне
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Педагог-психолог по образованию, эксперт по клиентскому опыту по призванию
+                </h2>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start max-w-6xl mx-auto">
+                <div class="space-y-6">
+                    <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-gray-100 card-hover">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-3">
+                            <div class="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-700">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            </div>
+                            Образование
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="font-semibold text-gray-900">Новосибирский государственный педагогический университет</div>
+                                <div class="text-sm text-gray-500">2022 • Бакалавр</div>
+                                <div class="text-sm text-gray-600 mt-1">Институт детства, Педагогика и психология</div>
+                            </div>
+                            <div class="pt-4 border-t border-gray-100">
+                                <div class="font-semibold text-gray-900">Школа скорочтения IQ007</div>
+                                <div class="text-sm text-gray-500">2023 • Повышение квалификации</div>
+                                <div class="text-sm text-gray-600 mt-1">Менеджер по работе с клиентами</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-gray-100 card-hover">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-3">
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center text-blue-700">
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </div>
+                            Личные качества
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Ответственность</span>
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Обучаемость</span>
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Коммуникабельность</span>
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Пунктуальность</span>
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Стрессоустойчивость</span>
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Ориентация на клиента</span>
+                            <span class="px-3 py-1.5 bg-gray-50 rounded-full text-sm text-gray-700 border border-gray-200">Деловая этика</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-gray-100">
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Менеджер по работе с клиентами и специалист по клиентскому сервису с опытом более <strong class="text-gray-900">3 лет в сфере офлайн-образования и EdTech</strong>.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Имею профильное высшее образование (педагог-психолог), что помогает глубоко понимать потребности родителей и учеников, выстраивать экологичную коммуникацию и повышать LTV.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Специализируюсь на онбординге, продаже образовательных продуктов и урегулировании сложных ситуаций. Наличие сильного маркетингового бэкграунда позволяет мне понимать CJM, эффективно работать с конверсией из заявки в продажу и анализировать причины оттока.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            Легко адаптируюсь к новым CRM и работаю с большими объемами информации.
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-emerald-700 to-emerald-800 rounded-2xl p-6 md:p-8 text-white shadow-lg">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-3">
+                            <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                            Желаемая должность
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-emerald-300" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Менеджер по работе с клиентами</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-emerald-300" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Аккаунт-менеджер</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-emerald-300" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Администратор</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-emerald-300" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Менеджер по продажам</span>
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-6 border-t border-emerald-600">
+                            <div class="text-sm text-emerald-200 mb-2">Формат работы:</div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-emerald-600/50 rounded-full text-sm">На месте работодателя</span>
+                                <span class="px-3 py-1 bg-emerald-600/50 rounded-full text-sm">Удалённо</span>
+                                <span class="px-3 py-1 bg-emerald-600/50 rounded-full text-sm">Гибрид</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-3xl mx-auto mb-16 text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-emerald-50 rounded-full text-emerald-700 text-sm font-semibold mb-6">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    Опыт работы
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Профессиональный путь и достижения
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    От digital-маркетинга до менеджмента клиентского сервиса в EdTech
+                </p>
+            </div>
+
+            <div class="max-w-5xl mx-auto relative timeline-line">
+                <!-- Experience Item 1 -->
+                <div class="relative mb-12 md:mb-16 pl-12 md:pl-0">
+                    <div class="absolute left-0 md:left-1/2 top-0 w-5 h-5 bg-emerald-700 rounded-full border-4 border-white shadow-md md:-translate-x-1/2"></div>
+                    <div class="md:w-1/2 md:pr-12 md:text-right md:ml-auto">
+                        <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                            <div class="flex items-center gap-3 mb-4 md:justify-end">
+                                <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full">Май 2025 — Март 2026</span>
+                                <span class="text-gray-400 text-xs">11 месяцев</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">Аккаунт-менеджер</h3>
+                            <div class="text-emerald-700 font-medium mb-2">ИП Сотников Кирилл Александрович</div>
+                            <span class="text-sm text-gray-500">E-commerce / Avito</span>
+                            
+                            <div class="mt-4 pt-4 border-t border-gray-200 md:text-left">
+                                <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    Достижения
+                                </h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Вела портфель из 5–8 аккаунтов одновременно</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Запускала аккаунты с нуля до стабильных продаж</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Улучшала рейтинг аккаунтов до 4.9-5.0</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Запустила Telegram-магазин как дополнительный канал</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="relative mb-12 md:mb-16 pl-12 md:pl-0">
+                    <div class="absolute left-0 md:left-1/2 top-0 w-5 h-5 bg-emerald-700 rounded-full border-4 border-white shadow-md md:-translate-x-1/2"></div>
+                    <div class="md:w-1/2 md:pl-12 md:ml-auto">
+                        <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full">Авг 2024 — Май 2025</span>
+                                <span class="text-gray-400 text-xs">10 месяцев</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">Менеджер по работе с клиентами</h3>
+                            <div class="text-emerald-700 font-medium mb-2">ИП Журавлёв Михаил Сергеевич</div>
+                            <span class="text-sm text-gray-500">EdTech</span>
+                            
+                            <div class="mt-4 pt-4 border-t border-gray-200">
+                                <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    Достижения
+                                </h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Конвертировала 55–70% теплых лидов в покупку</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Обрабатывала 40–60 обращений в неделю (SLA до 15 мин)</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Участвовала в подготовке школы к лицензированию</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="relative mb-12 md:mb-16 pl-12 md:pl-0">
+                    <div class="absolute left-0 md:left-1/2 top-0 w-5 h-5 bg-emerald-700 rounded-full border-4 border-white shadow-md md:-translate-x-1/2"></div>
+                    <div class="md:w-1/2 md:pr-12 md:text-right md:ml-auto">
+                        <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                            <div class="flex items-center gap-3 mb-4 md:justify-end">
+                                <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full">Май 2020 — Май 2025</span>
+                                <span class="text-gray-400 text-xs">5 лет 1 месяц</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">Project Manager / Маркетолог</h3>
+                            <div class="text-emerald-700 font-medium mb-2">Фриланс</div>
+                            <span class="text-sm text-gray-500">Digital Marketing</span>
+                            
+                            <div class="mt-4 pt-4 border-t border-gray-200 md:text-left">
+                                <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    Достижения
+                                </h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Вела до 4–5 проектов параллельно без нарушения дедлайнов</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Снижала стоимость заявки на 20-30% через A/B тестирование</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Запускала аккаунты с полной упаковкой и стратегией</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 4 -->
+                <div class="relative mb-12 md:mb-16 pl-12 md:pl-0">
+                    <div class="absolute left-0 md:left-1/2 top-0 w-5 h-5 bg-emerald-700 rounded-full border-4 border-white shadow-md md:-translate-x-1/2"></div>
+                    <div class="md:w-1/2 md:pl-12 md:ml-auto">
+                        <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full">Мар 2023 — Авг 2024</span>
+                                <span class="text-gray-400 text-xs">1 год 6 месяцев</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">Администратор</h3>
+                            <div class="text-emerald-700 font-medium mb-2">Школа скорочтения IQ007</div>
+                            <span class="text-sm text-gray-500">EdTech / Офлайн</span>
+                            
+                            <div class="mt-4 pt-4 border-t border-gray-200">
+                                <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    Достижения
+                                </h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Сопровождала базу из 120–150 активных клиентов ежедневно</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Увеличила заполняемость групп с 65% до 90%</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Выполняла план продаж абонементов</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 5 -->
+                <div class="relative pl-12 md:pl-0">
+                    <div class="absolute left-0 md:left-1/2 top-0 w-5 h-5 bg-emerald-700 rounded-full border-4 border-white shadow-md md:-translate-x-1/2"></div>
+                    <div class="md:w-1/2 md:pr-12 md:text-right md:ml-auto">
+                        <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                            <div class="flex items-center gap-3 mb-4 md:justify-end">
+                                <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full">Сен 2022 — Мар 2023</span>
+                                <span class="text-gray-400 text-xs">7 месяцев</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1">Администратор</h3>
+                            <div class="text-emerald-700 font-medium mb-2">ЦРИ Филиппок</div>
+                            <span class="text-sm text-gray-500">Образовательный центр</span>
+                            
+                            <div class="mt-4 pt-4 border-t border-gray-200 md:text-left">
+                                <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-3 flex items-center gap-2">
+                                    <svg class="w-4 h-4 text-amber-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    Достижения
+                                </h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Увеличила охваты в соцсетях на 40%</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        <span>Совмещала административную и маркетинговую функции</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 md:py-28 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full text-emerald-700 text-sm font-semibold mb-6 shadow-sm">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    Навыки
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Профессиональные компетенции
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    Инструменты и навыки, которые я использую в работе
+                </p>
+            </div>
+
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
+                <!-- Hard Skills -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 card-hover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-700">
+                            <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        </div>
+                        Hard Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">amoCRM</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">B2C Продажи</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Онбординг</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Работа с возражениями</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Удержание (Retention)</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Юнит-экономика</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Customer Journey Map</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Avito Pro</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Таргетированная реклама</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">SMM</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">SEO</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">A/B Тестирование</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Google Docs</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Деловая переписка</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Тёплые звонки</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 card-hover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center text-blue-700">
+                            <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        Soft Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Работоспособность</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Обучаемость</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Коммуникабельность</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Пунктуальность</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Организаторские навыки</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Деловая этика</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Работа в команде</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Грамотная речь</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Телефонные переговоры</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Стрессоустойчивость</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Ориентация на клиента</span>
+                        <span class="skill-tag px-4 py-2.5 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 cursor-default">Детская психология</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="max-w-4xl mx-auto mt-12">
+                <h3 class="text-center text-lg font-bold text-gray-900 mb-6">Инструменты и технологии</h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <div class="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all">
+                        <svg class="text-emerald-700 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        <span class="font-medium text-gray-700">amoCRM</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all">
+                        <svg class="text-emerald-700 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+                        <span class="font-medium text-gray-700">Avito Pro</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all">
+                        <svg class="text-emerald-700 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        <span class="font-medium text-gray-700">Google Docs</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all">
+                        <svg class="text-emerald-700 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        <span class="font-medium text-gray-700">Telegram</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all">
+                        <svg class="text-emerald-700 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        <span class="font-medium text-gray-700">SMM Tools</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all">
+                        <svg class="text-emerald-700 w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        <span class="font-medium text-gray-700">Target Ads</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-emerald-50 rounded-full text-emerald-700 text-sm font-semibold mb-6 shadow-sm">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    Образование
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Академическая подготовка
+                </h2>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
+                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-700 shrink-0">
+                            <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-900 mb-1">Новосибирский государственный педагогический университет</h3>
+                            <div class="text-sm text-gray-500 mb-2">2022 • Бакалавр</div>
+                            <p class="text-gray-600 text-sm">Институт детства, Педагогика и психология</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-100">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-700 shrink-0">
+                            <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 8h10"/><path d="M7 12h5"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-900 mb-1">Школа скорочтения IQ007</h3>
+                            <div class="text-sm text-gray-500 mb-2">2023 • Повышение квалификации</div>
+                            <p class="text-gray-600 text-sm">Менеджер по работе с клиентами</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="gradient-bg text-white py-20 md:py-28">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-emerald-700/30 rounded-full text-emerald-300 text-sm font-semibold mb-8">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    Свяжитесь со мной
+                </div>
+                
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+                    Готовы обсудить ваш проект?
+                </h2>
+                <p class="text-emerald-100 text-lg mb-10 max-w-2xl mx-auto">
+                    Открыта к предложениям (гибрид в Москве или удалённый формат). 
+                    Буду рада пообщаться и рассказать о своём опыте подробнее.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                    <a href="https://t.me/vlr_srg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-emerald-700 rounded-full font-bold text-lg shadow-lg hover:bg-emerald-50 hover:-translate-y-1 transition-all duration-300">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        Написать в Telegram
+                    </a>
+                    <a href="tel:+79994681947" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-emerald-800/50 text-white rounded-full font-bold text-lg border border-emerald-600 hover:bg-emerald-800 hover:-translate-y-1 transition-all duration-300">
+                        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.6 1.32h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6.09 6.09l1.04-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +7 (999) 468-19-47
+                    </a>
+                </div>
+
+                <!-- Contact Info Grid -->
+                <div class="grid md:grid-cols-3 gap-6 max-w-3xl mx-auto mb-12">
+                    <a href="mailto:vlr.srg@mail.ru" class="bg-emerald-800/50 rounded-2xl p-6 hover:bg-emerald-800/70 transition-colors block">
+                        <svg class="text-emerald-300 mx-auto mb-3 w-8 h-8" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <div class="font-semibold mb-1">Email</div>
+                        <div class="text-emerald-200 hover:text-white transition-colors text-sm">vlr.srg@mail.ru</div>
+                    </a>
+                    <div class="bg-emerald-800/50 rounded-2xl p-6 hover:bg-emerald-800/70 transition-colors">
+                        <svg class="text-emerald-300 mx-auto mb-3 w-8 h-8" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <div class="font-semibold mb-1">Локация</div>
+                        <div class="text-emerald-200 text-sm">Москва, м. Текстильщики</div>
+                    </div>
+                    <div class="bg-emerald-800/50 rounded-2xl p-6 hover:bg-emerald-800/70 transition-colors">
+                        <svg class="text-emerald-300 mx-auto mb-3 w-8 h-8" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        <div class="font-semibold mb-1">Формат</div>
+                        <div class="text-emerald-200 text-sm">Гибрид / Удалённо / Офис</div>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t border-emerald-700">
+                    <p class="text-emerald-300 text-sm">
+                        © 2026 Валерия Сергеева. Все права защищены.
+                    </p>
+                    <p class="text-emerald-400 text-xs mt-2">
+                        Резюме обновлено 4 марта 2026
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Button (Mobile) -->
+    <a href="https://t.me/vlr_srg" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 md:hidden flex items-center justify-center w-14 h-14 bg-emerald-700 text-white rounded-full shadow-lg shadow-emerald-700/30 hover:bg-emerald-600 hover:scale-110 transition-all duration-300">
+        <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide icons
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    observer.unobser
